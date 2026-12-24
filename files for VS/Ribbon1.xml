@@ -1,0 +1,29 @@
+<customUI xmlns="http://schemas.microsoft.com/office/2009/07/customui" onLoad="Ribbon_Load">
+  <ribbon>
+    <tabs>
+      <!-- TabReadMessage = η ribbon tab όταν είναι ανοιχτό/επιλεγμένο ένα μήνυμα -->
+      <tab idMso="TabReadMessage">
+        <group id="SubjectEditorGroup" label="Subject Editor">
+          <button id="btnEditSubject"
+                  label="Αλλαγή Τίτλου"
+                  size="large"
+                  onAction="OnEditSubjectClick"
+                  imageMso="FileSaveAs"
+                  screentip="Αλλαγή τίτλου (τοπικά)"
+                  supertip="Αλλάζει τον τίτλο του επιλεγμένου μηνύματος μόνο τοπικά. Δεν στέλνεται τίποτα στον server." />
+        </group>
+      </tab>
+      <!-- TabMail = η ribbon tab στη λίστα μηνυμάτων (Inbox), για δεξί-κλικ εναλλακτικά θα χρειαζόταν CommandBars -->
+      <tab idMso="TabMail">
+        <group id="SubjectEditorGroupList" label="Subject Editor">
+          <button id="btnEditSubjectList"
+                  label="Αλλαγή Τίτλου"
+                  size="large"
+                  onAction="OnEditSubjectClick"
+                  imageMso="FileSaveAs"
+                  screentip="Αλλαγή τίτλου επιλεγμένου μηνύματος (τοπικά)" />
+        </group>
+      </tab>
+    </tabs>
+  </ribbon>
+</customUI>
